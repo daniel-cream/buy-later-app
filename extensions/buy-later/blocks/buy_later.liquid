@@ -1,0 +1,15 @@
+<div
+  id="buy-later-root"
+  data-proxy-url="/apps/buy-later"
+  data-logged-in="{% if customer %}true{% else %}false{% endif %}"
+></div>
+
+<script src="{{ 'buy-later.js' | asset_url }}" defer></script>
+
+{% schema %}
+{
+  "name": "Buy Later",
+  "target": "section",
+  "settings": []
+}
+{% endschema %}

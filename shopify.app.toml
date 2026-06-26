@@ -1,0 +1,25 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+client_id = "2344520af73cfc17b856d353fba6af51"
+name = "buy-later-app"
+application_url = "https://example.com"
+embedded = true
+
+[build]
+automatically_update_urls_on_dev = true
+include_config_on_deploy = true
+
+[webhooks]
+api_version = "2026-07"
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "write_products,read_customers,write_customers"
+
+[[app_proxy]]
+url = "https://example.com/apps/buy-later"
+prefix = "apps"
+subpath = "buy-later"
+
+[auth]
+redirect_urls = [ "https://example.com/api/auth" ]
